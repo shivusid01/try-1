@@ -338,6 +338,10 @@ const server = app.listen(PORT, () => {
   console.log(`💳 Razorpay: ${process.env.RAZORPAY_KEY_ID ? '✅ Configured' : '❌ Not configured'}`);
   console.log(`📧 Email: ${process.env.EMAIL_USER || process.env.SMTP_USER ? '✅ Configured' : '❌ Not configured'}`);
   console.log('='.repeat(50));
+  app.get("/", (req, res) => {
+  res.send("Backend is running 🚀");
+});
+
   console.log('📋 Available Routes:');
   console.log('  - /api/health               - Health check');
   console.log('  - /api/auth/*              - Authentication');
@@ -349,7 +353,10 @@ const server = app.listen(PORT, () => {
   console.log('  - /api/contact/*           - Contact form');
   console.log('  - /api/test/razorpay       - Test Razorpay config');
   console.log('  - /api/test/email          - Test Email config');
+
   console.log('='.repeat(50));
+
+
 });
 
 // Export for testing
