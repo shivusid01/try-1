@@ -148,12 +148,11 @@
 
 import axios from 'axios';
 
-// const API_URL = 'https://try-1-w0un.onrender.com/api';
-const API_URL = 'https://event-backend-brown.vercel.app/api';
+const API_URL = 'http://localhost:5000/api';
 
 // Axios instance
 const api = axios.create({
-  baseURL: 'https://event-backend-brown.vercel.app/api',
+  baseURL: 'http://localhost:5000/api',
   headers: {
     'Content-Type': 'application/json',
   },

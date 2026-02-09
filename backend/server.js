@@ -27,8 +27,8 @@ const app = express();
 
 // CORS Configuration
 const allowedOrigins = [
-  process.env.APP_URL || 'http://localhost:5173' || 'https://stalwart-macaron-e54521.netlify.app/',
-  process.env.FRONTEND_URL || 'http://localhost:5173' || 'https://stalwart-macaron-e54521.netlify.app/',
+  process.env.APP_URL || 'http://localhost:5173',
+  process.env.FRONTEND_URL || 'http://localhost:5173',
   'http://localhost:5174',
   'http://localhost:3000',
   'https://dashboard.razorpay.com'
